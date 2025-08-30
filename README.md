@@ -1,5 +1,30 @@
-# Vue 3 + Vite
+# Project Setup
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+This guide will walk you through the steps to run the **To-do** project locally.
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+## Prerequisites
+
+Before you begin, ensure that you have the following installed:
+
+- **Node.js** (v14.x or higher)
+- **npm** (Node Package Manager)
+
+## Setup Instructions
+
+### 1. Clone the Repository
+
+Navigate to the project folder:
+
+```bash
+cd vue3-todo-app
+```
+
+### 2. Install Dependencies
+```bash
+npm install
+```
+
+### 2. Run the Project
+```bash
+npm run dev
+```
